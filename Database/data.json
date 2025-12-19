@@ -1,0 +1,472 @@
+{
+    "Bang Gia Phuc Hinh Don Le": {
+        "Rang Su Dan": {
+            "Kim Loai": 3000000,
+            "Titan": 6000000,
+            "Zirco": 12000000,
+            "Bio HPP": 16000000
+        },
+        "Gia rang su bat vit tren Multi Unit": {
+            "Tru phuc hinh Multi Unit": 20000000,
+            "Rang su (Kim loai, Titan, Zirco, BioHPP)": "Tuy chon theo gia rang su"
+        },
+        "Abutment Zirconia": 4400000
+    },
+    "Bang Gia Phuc Hinh Bat Vit": {
+        "Ham gia thao lap (Rang composite nen nhua cuong luc)": {
+            "2 Implant": 140000000,
+            "Thanh bar, nut bam": {
+                "3 Implant": 150000000,
+                "4 Implant": 160000000,
+                "5 Implant": 180000000,
+                "6 Implant": 200000000
+            }
+        },
+        "Ham Phuc Hinh Bat Vit (HYBRID)": {
+            "4 Implant": {
+                "Suon Titan": {
+                    "Rang Nhua": 140000000,
+                    "Rang Su": 300000000
+                },
+                "Suon Zirco/Bio": {
+                    "Rang Nhua": 220000000,
+                    "Rang Su": 380000000
+                }
+            },
+            "5 Implant": "+28000000 cho moi loai phuc hinh",
+            "6 Implant": {
+                "Suon Titan": {
+                    "Rang Nhua": 180000000,
+                    "Rang Su": 340000000
+                },
+                "Suon Zirco/Bio HPP": {
+                    "Rang Nhua": 260000000,
+                    "Rang Su": 420000000
+                }
+            }
+        },
+        "Phuc Hinh Tam Tuc Thi Toan Ham": {
+            "Rang Tam Toan Ham": 40000000,
+            "Cylinder": 8000000
+        }
+    },
+    "Bang Gia Cay Ghep Implant": {
+        "Chi phi cay ghep 1 tru Implant": {
+            "OSSTEM (KOREA)": 30000000,
+            "RITTER (GERMANY)": 40000000,
+            "SIC (SWISS/GERMANY)": 40000000,
+            "NOBEL BIOCARE (USA/SWEDEN)": 48000000,
+            "NOBEL ACTIVE/PARALLEL (USA/SWEDEN)": 58000000,
+            "STRAUMANN SLActive (SWISS)": 64000000,
+            "NOBEL TiUltra - ACTIVE/PARALLEL (USA/SWEDEN)": 64000000,
+            "STRAUMANN BLX (SWISS)": 70000000,
+            "Implant Zygoma NOBEL (USA)": 100000000
+        },
+        "Chi phi ghep xuong, mang va mo lien ket": {
+            "Mang Xuong Tong Hop": {
+                "Xuong Khu Khoang": 10000000,
+                "Mang Collagen": {
+                    "15x20mm": 8000000,
+                    "20x30mm": 10000000,
+                    "30x40mm": 14000000
+                },
+                "Mang Titan, PTFE": 12000000,
+                "Vit (Tack) Neo Xuong, Mang": 1200000
+            },
+            "Mang Xuong Tu Than": {
+                "Ghep Xuong Tu Than": 12000000,
+                "Mo Lien Ket": 10000000,
+                "Mang PRP (Tu Than)": 10000000,
+                "Ghep Xuong Mao Chau": 40000000
+            }
+        },
+        "Chi phi nang xoang": {
+            "Nang Xoang Kin": 8000000,
+            "Nang Xoang Ho": 12000000
+        },
+        "Chi phi chup CT CONE BEAM": {
+            "Chup CT Cone Beam 1 Ham": 1100000,
+            "Chup CT Cone Beam 2 Ham": 1800000
+        },
+        "Mang Huong Dan/in So Mat": {
+            "Gia Co Ban": 6600000,
+            "Phu Thu Them Cho Mot Don Vi": 1400000
+        }
+    },
+    "Danh Muc Ky Thuat": {
+        "Kham - Ho so": {
+            "Don gia": 10000,
+            "Don vi tinh": "Luot"
+        },
+        "Nho rang": {
+            "Rang cua, rang nanh": {
+                "Don gia": 100000,
+                "Don vi tinh": "Cai"
+            },
+            "Rang coi nho": {
+                "Don gia": 120000,
+                "Don vi tinh": "Cai"
+            },
+            "Rang coi lon tren": {
+                "Don gia": 140000,
+                "Don vi tinh": "Cai"
+            },
+            "Rang coi lon duoi": {
+                "Don gia": 180000,
+                "Don vi tinh": "Cai"
+            },
+            "Nho rang lung lay": {
+                "Don gia": 100000,
+                "Don vi tinh": "Cai"
+            },
+            "Nho chan rang vinh vien": {
+                "Don gia": 120000,
+                "Don vi tinh": "Cai"
+            },
+            "Khau o rang": {
+                "Don gia": 100000,
+                "Don vi tinh": "Cai"
+            }
+        },
+        "Tieu phau thuat": {
+            "Rang khon moc lech nho tieu phau": {
+                "Don gia": 600000,
+                "Don vi tinh": "Cai"
+            },
+            "Phau thuat dieu chinh xuong o rang": {
+                "Don gia": 400000,
+                "Don vi tinh": "Cai"
+            },
+            "Phau thuat cat chop": {
+                "Don gia": 600000,
+                "Don vi tinh": "Cai"
+            }
+        },
+        "Nha chu": {
+            "Cao voi rang": {
+                "Don gia": 100000,
+                "Don vi tinh": "2 ham"
+            },
+            "Dieu tri viem nha chu khong phau thuat": {
+                "Don gia": 200000,
+                "Don vi tinh": "Vung ham",
+                "Ghi chu": "Nao tui nha chu"
+            },
+            "Phau thuat lat vat lam sach": {
+                "Don gia": 200000,
+                "Don vi tinh": "Lan"
+            },
+            "Cat thang": {
+                "Don gia": 200000,
+                "Don vi tinh": "Lan"
+            },
+            "Phau thuat nuou": {
+                "Don gia": 1000000,
+                "Don vi tinh": "Rang"
+            }
+        },
+        "Chua rang - Noi nha": {
+            "Tai tao than rang": {
+                "Don gia": 300000,
+                "Don vi tinh": "Rang"
+            },
+            "Tram composite xoang I, III": {
+                "Don gia": 200000,
+                "Don vi tinh": "Xoang"
+            },
+            "Tram composite xoang II, IV, V": {
+                "Don gia": 240000,
+                "Don vi tinh": "Xoang"
+            },
+            "Tram GIC": {
+                "Don gia": 200000,
+                "Don vi tinh": "Xoang"
+            },
+            "Tram dap mat, ho ke": {
+                "Don gia": 400000,
+                "Don vi tinh": "Cai"
+            },
+            "Tram phong ngua": {
+                "Don gia": 160000,
+                "Don vi tinh": "Cai"
+            },
+            "Chua tuy": {
+                "Rang cua, rang nanh": {
+                    "Don gia": 500000,
+                    "Ghi chu": "4 phim"
+                },
+                "Rang coi nho": {
+                    "Don gia": 600000,
+                    "Ghi chu": "4 phim"
+                },
+                "Rang coi lon": {
+                    "Don gia": 800000,
+                    "Ghi chu": "5 phim"
+                },
+                "Chua lai tuy (Dong them)": {
+                    "Don gia": 300000
+                }
+            }
+        },
+        "Phuc Hinh Thao Lap": {
+            "1 rang": {
+                "Don gia": 200000,
+                "Don vi tinh": "Rang"
+            },
+            "1 ham toan ham": {
+                "Don gia": 3000000,
+                "Don vi tinh": "Ham"
+            },
+            "2 ham toan ham": {
+                "Don gia": 6000000,
+                "Don vi tinh": "Ham"
+            },
+            "Sua chua ham": {
+                "Va ham": {
+                    "Don gia": 200000,
+                    "Don vi tinh": "Ham"
+                },
+                "Thay nen": {
+                    "Don gia": 600000,
+                    "Don vi tinh": "Ham"
+                },
+                "Dem ham nhua nau": {
+                    "Don gia": 500000,
+                    "Don vi tinh": "Ham"
+                },
+                "Them, thay moc": {
+                    "Don gia": 100000,
+                    "Don vi tinh": "Cai"
+                },
+                "Them, thay rang": {
+                    "Don gia": 100000,
+                    "Don vi tinh": "Cai"
+                },
+                "Chua dau": {
+                    "Don gia": 100000,
+                    "Don vi tinh": "Lan"
+                },
+                "Moc deo": {
+                    "Don gia": 400000,
+                    "Don vi tinh": "Cai"
+                },
+                "Ham deo": {
+                    "Don gia": 1400000,
+                    "Don vi tinh": "Cai"
+                }
+            },
+            "Ham khung bo (Rang tinh rieng)": {
+                "Don gia": 1500000,
+                "Don vi tinh": "Cai"
+            },
+            "Dieu tri tien phuc hinh": {
+                "Dem ham nhua tu cung (Ham cu)": {
+                    "Don gia": 200000,
+                    "Don vi tinh": "Ham"
+                },
+                "Dieu chinh khop can (Ham cu)": {
+                    "Don gia": 200000,
+                    "Don vi tinh": "Ham"
+                }
+            }
+        },
+        "Phuc Hinh Co Dinh": {
+            "Tai tao cui rang (co chot)": {
+                "Don gia": 300000,
+                "Don vi tinh": "Rang"
+            },
+            "Mao, cau rang kim loai toan dien": {
+                "Don gia": 700000,
+                "Don vi tinh": "Rang"
+            },
+            "Mao, cau rang kim loai - su": {
+                "Don gia": 1000000,
+                "Don vi tinh": "Rang"
+            },
+            "Su titan": {
+                "Don gia": 1400000,
+                "Don vi tinh": "Rang"
+            },
+            "Ham khung Ti (chua bao gom rang)": {
+                "Don gia": 3000000,
+                "Don vi tinh": "Rang"
+            },
+            "Su zirconia": {
+                "Don gia": 5000000,
+                "Don vi tinh": "Rang"
+            },
+            "Su cercon": {
+                "Don gia": 7000000,
+                "Don vi tinh": "Rang"
+            },
+            "Dieu chinh, gan lai, thao PHCD": {
+                "Don gia": 200000,
+                "Don vi tinh": "Rang"
+            },
+            "Ham tam": {
+                "Don gia": 100000,
+                "Don vi tinh": "Rang"
+            },
+            "Mao tam": {
+                "Don gia": 30000,
+                "Don vi tinh": "Rang"
+            },
+            "Cau rang tam": {
+                "Don gia": 30000,
+                "Don vi tinh": "Rang"
+            },
+            "Cui gia duc": {
+                "Don gia": 200000,
+                "Don vi tinh": "Cai"
+            }
+        },
+        "Dieu Tri Rang Sua": {
+            "Nho rang sua (te boi)": {
+                "Don gia": 40000,
+                "Don vi tinh": "Rang"
+            },
+            "Nho rang sua (te chich)": {
+                "Don gia": 100000,
+                "Don vi tinh": "Rang"
+            },
+            "Tram rang sua bang GIC": {
+                "Don gia": 100000,
+                "Don vi tinh": "Rang"
+            },
+            "Tram rang sua bang composite": {
+                "Don gia": 160000,
+                "Don vi tinh": "Rang"
+            },
+            "Tram du phong ho rang mat nhai": {
+                "Don gia": 160000,
+                "Don vi tinh": "Rang"
+            },
+            "Dat gel Fluor phong ngua": {
+                "Don gia": 100000,
+                "Don vi tinh": "Ham"
+            },
+            "Lay tuy chan rang sua": {
+                "Don gia": 400000,
+                "Don vi tinh": "Rang",
+                "Ghi chu": "2 phim"
+            },
+            "Mao nhua rang cua (Strip crown)": {
+                "Don gia": 400000,
+                "Don vi tinh": "Rang"
+            },
+            "Mao kim loai lam san": {
+                "Don gia": 500000,
+                "Don vi tinh": "Rang"
+            },
+            "Bo giu khoang thao lap": {
+                "Don gia": 500000,
+                "Don vi tinh": "Ham"
+            },
+            "Giu khoang co dinh 1 ben": {
+                "Don gia": 800000,
+                "Don vi tinh": "Cai"
+            },
+            "Bo giu khoang co dinh 2 ben": {
+                "Don gia": 1600000,
+                "Don vi tinh": "Bo"
+            },
+            "Mat phang nghieng": {
+                "Don gia": 1000000,
+                "Don vi tinh": "Cai"
+            },
+            "Tam chan moi": {
+                "Don gia": 2000000,
+                "Don vi tinh": "Cai"
+            },
+            "Khi cu thao lap dieu tri can cheo 1 rang": {
+                "Don gia": 2000000,
+                "Don vi tinh": "Cai"
+            },
+            "Khi cu Quad Helix": {
+                "Don gia": 2000000,
+                "Don vi tinh": "Cai"
+            },
+            "Tieu phau": {
+                "Don gia": 500000,
+                "Don vi tinh": "Lan"
+            }
+        },
+        "Chinh Hinh Rang Mat": {
+            "Khi cu thao lap": {
+                "1 ham": {
+                    "Don gia": 3000000,
+                    "Don vi tinh": "Ham"
+                },
+                "2 ham": {
+                    "Don gia": 6000000,
+                    "Don vi tinh": "Ham"
+                },
+                "Lam lai khi cu 1 ham": {
+                    "Don gia": 600000,
+                    "Don vi tinh": "Ham"
+                },
+                "Lam lai khi cu 2 ham": {
+                    "Don gia": 1200000,
+                    "Don vi tinh": "Ham"
+                },
+                "Khi cu duy tri ket qua 1 ham": {
+                    "Don gia": 600000,
+                    "Don vi tinh": "Ham"
+                }
+            },
+            "Khi cu co dinh": {
+                "1 ham": {
+                    "Don gia": 20000000,
+                    "Don vi tinh": "Ham"
+                },
+                "2 ham": {
+                    "Don gia": 40000000,
+                    "Don vi tinh": "Ham"
+                },
+                "2 ham dieu tri tren 2 nam": {
+                    "Don gia": 52000000,
+                    "Don vi tinh": "Ham"
+                },
+                "2 ham su dung mac cai the he moi": {
+                    "Don gia": 56000000,
+                    "Don vi tinh": "Ham"
+                },
+                "2 ham su dung mac cai su": {
+                    "Don gia": 56000000,
+                    "Don vi tinh": "Ham"
+                }
+            },
+            "Nha cong cong": {
+                "Mang Flour khong thuoc": {
+                    "Don gia": 200000,
+                    "Dong vi tinh": "Mang",
+                    "Ghi chu": "2 ham"
+                }
+            },
+            "Dieu tri loan nang he thong nhai": {
+                "Mot mang nhai": {
+                    "Don gia": 1000000,
+                    "Dong vi tinh": "Mang"
+                },
+                "Mai chinh khop can don gian": {
+                    "Don gia": 300000,
+                    "Dong vi tinh": "Lan"
+                },
+                "Mai chinh khop can phuc tap": {
+                    "Don gia": 600000,
+                    "Dong vi tinh": "Lan"
+                }
+            },
+            "X-Quang rang": {
+                "Phim quanh chop": {
+                    "Don gia": 60000,
+                    "Dong vi tinh": "Phim"
+                },
+                "Phim toan canh": {
+                    "Don gia": 200000,
+                    "Dong vi tinh": "Phim"
+                }
+            }
+        }
+    }
+}

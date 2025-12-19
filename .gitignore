@@ -1,0 +1,7 @@
+*.mdj
+*/.vs
+*/.vscode
+*.txt
+*/bin
+*/obj
+*/node_modules
